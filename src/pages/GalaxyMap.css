@@ -1,0 +1,152 @@
+.galaxy-map {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.galaxy-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.map-view {
+  background: radial-gradient(circle, #1a1a2e 0%, #000000 100%);
+  border: 2px solid var(--sw-yellow);
+  border-radius: 16px;
+  padding: 2rem;
+  min-height: 600px;
+  position: relative;
+  overflow: hidden;
+}
+
+.galaxy-svg {
+  width: 100%;
+  height: 100%;
+  min-height: 600px;
+}
+
+.planet-dot {
+  transition: all 0.3s ease;
+  filter: drop-shadow(0 0 4px currentColor);
+}
+
+.planet-dot:hover {
+  r: 12;
+  filter: drop-shadow(0 0 8px currentColor);
+}
+
+.planet-label {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  filter: drop-shadow(0 0 4px #FFE81F);
+}
+
+.galaxy-center {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.planets-list {
+  background: var(--sw-light-gray);
+  border: 2px solid var(--sw-gray);
+  border-radius: 16px;
+  padding: 2rem;
+}
+
+.planets-list h3 {
+  font-family: 'Orbitron', sans-serif;
+  color: var(--sw-yellow);
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.planets-scroll {
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.planet-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  margin-bottom: 0.5rem;
+  background: var(--sw-gray);
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.planet-item:hover {
+  border-color: var(--sw-yellow);
+  transform: translateX(5px);
+}
+
+.planet-item.selected {
+  border-color: var(--sw-yellow);
+  background: rgba(255, 232, 31, 0.1);
+}
+
+.planet-icon {
+  font-size: 1.5rem;
+}
+
+.planet-name {
+  color: var(--sw-text);
+  font-weight: 500;
+}
+
+.planet-details {
+  background: var(--sw-light-gray);
+  border: 2px solid var(--sw-yellow);
+  border-radius: 16px;
+  padding: 2rem;
+  margin-top: 2rem;
+}
+
+.details-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2rem;
+  color: var(--sw-yellow);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  background: var(--sw-gray);
+  border-radius: 8px;
+}
+
+.detail-label {
+  color: #cccccc;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.detail-value {
+  color: var(--sw-text);
+  font-weight: 300;
+}
+
+@media (max-width: 768px) {
+  .galaxy-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .map-view {
+    min-height: 400px;
+  }
+}
+

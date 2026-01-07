@@ -1,0 +1,185 @@
+.mission-generator {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.generator-controls {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.generate-btn {
+  padding: 1.5rem 4rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: var(--sw-yellow);
+  color: var(--sw-dark);
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-family: 'Orbitron', sans-serif;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 232, 31, 0.3);
+}
+
+.generate-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 25px rgba(255, 232, 31, 0.5);
+}
+
+.mission-card {
+  background: linear-gradient(135deg, var(--sw-light-gray) 0%, var(--sw-gray) 100%);
+  border: 3px solid var(--sw-yellow);
+  border-radius: 20px;
+  padding: 3rem;
+  margin-bottom: 3rem;
+  animation: slideIn 0.5s ease-out;
+  box-shadow: 0 10px 40px rgba(255, 232, 31, 0.2);
+}
+
+.mission-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid var(--sw-yellow);
+}
+
+.mission-type {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.5rem;
+  color: var(--sw-yellow);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.difficulty-badge {
+  padding: 0.5rem 1.5rem;
+  border-radius: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+}
+
+.difficulty-badge.легкая {
+  background: #44FF44;
+  color: #000;
+}
+
+.difficulty-badge.средняя {
+  background: #FFAA44;
+  color: #000;
+}
+
+.difficulty-badge.сложная {
+  background: #FF4444;
+  color: #fff;
+}
+
+.difficulty-badge.экстремальная {
+  background: #AA0000;
+  color: #fff;
+  animation: pulse 1s ease-in-out infinite;
+}
+
+.mission-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.mission-section {
+  background: var(--sw-gray);
+  border: 2px solid rgba(255, 232, 31, 0.3);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.section-title {
+  font-family: 'Orbitron', sans-serif;
+  color: var(--sw-yellow);
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+}
+
+.mission-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.info-name {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--sw-text);
+  margin-bottom: 0.5rem;
+}
+
+.info-detail {
+  color: #cccccc;
+  font-size: 0.9rem;
+}
+
+.mission-reward {
+  text-align: center;
+  padding: 1.5rem;
+  background: rgba(255, 232, 31, 0.1);
+  border-radius: 12px;
+  border: 2px solid var(--sw-yellow);
+}
+
+.reward-label {
+  font-size: 1.2rem;
+  color: #cccccc;
+  margin-right: 1rem;
+}
+
+.reward-amount {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--sw-yellow);
+  text-shadow: 0 0 10px var(--sw-yellow);
+}
+
+.mission-history {
+  background: var(--sw-light-gray);
+  border: 2px solid var(--sw-gray);
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.mission-history h3 {
+  font-family: 'Orbitron', sans-serif;
+  color: var(--sw-yellow);
+  margin-bottom: 1rem;
+}
+
+.history-note {
+  color: #cccccc;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .mission-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .mission-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .mission-type {
+    font-size: 1.8rem;
+  }
+}
+

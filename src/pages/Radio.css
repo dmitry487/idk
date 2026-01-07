@@ -1,0 +1,25 @@
+.radio-page {
+  padding: 24px 32px;
+  margin-left: 240px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #1a1a1a 0%, #000000 100%);
+}
+
+.page-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.page-subtitle {
+  font-size: 16px;
+  color: #b3b3b3;
+}
+
+@media (max-width: 768px) {
+  .radio-page {
+    margin-left: 70px;
+    padding: 16px;
+  }
+}

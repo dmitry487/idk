@@ -1,0 +1,212 @@
+.battle-arena {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3rem;
+  color: var(--sw-yellow);
+  text-align: center;
+  margin-bottom: 3rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-shadow: 0 0 20px var(--sw-yellow);
+}
+
+.battle-container {
+  background: var(--sw-light-gray);
+  border: 2px solid var(--sw-gray);
+  border-radius: 16px;
+  padding: 3rem;
+}
+
+.fighters-section {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 2rem;
+  align-items: start;
+  margin-bottom: 3rem;
+}
+
+.fighter-select {
+  background: var(--sw-gray);
+  border: 2px solid var(--sw-yellow);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.fighter-select h3 {
+  font-family: 'Orbitron', sans-serif;
+  color: var(--sw-yellow);
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.fighter-select-input {
+  width: 100%;
+  padding: 1rem;
+  background: var(--sw-dark);
+  border: 2px solid var(--sw-yellow);
+  border-radius: 8px;
+  color: var(--sw-text);
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  font-family: 'Roboto', sans-serif;
+}
+
+.fighter-select-input:focus {
+  outline: none;
+  border-color: var(--sw-yellow);
+  box-shadow: 0 0 10px rgba(255, 232, 31, 0.5);
+}
+
+.fighter-stats {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 232, 31, 0.3);
+}
+
+.fighter-stats p {
+  margin: 0.5rem 0;
+  color: #cccccc;
+}
+
+.vs-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.vs-text {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--sw-yellow);
+  text-shadow: 
+    0 0 20px var(--sw-yellow),
+    0 0 40px var(--sw-yellow);
+  animation: pulse 1s ease-in-out infinite;
+}
+
+.battle-controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.battle-btn, .reset-btn {
+  padding: 1rem 3rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-family: 'Orbitron', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.battle-btn {
+  background: var(--sw-yellow);
+  color: var(--sw-dark);
+}
+
+.battle-btn:hover:not(:disabled) {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px var(--sw-yellow);
+}
+
+.battle-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.reset-btn {
+  background: transparent;
+  color: var(--sw-text);
+  border: 2px solid var(--sw-text);
+}
+
+.reset-btn:hover {
+  background: var(--sw-text);
+  color: var(--sw-dark);
+}
+
+.battle-result {
+  margin-top: 3rem;
+  text-align: center;
+  animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.result-header h3 {
+  font-family: 'Orbitron', sans-serif;
+  color: var(--sw-yellow);
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.winner-card {
+  background: linear-gradient(135deg, var(--sw-yellow) 0%, #ffd700 100%);
+  color: var(--sw-dark);
+  border-radius: 16px;
+  padding: 3rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 0 30px rgba(255, 232, 31, 0.5);
+}
+
+.winner-name {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 900;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.result-stats {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.result-stats p {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.loser-info {
+  color: #cccccc;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .fighters-section {
+    grid-template-columns: 1fr;
+  }
+  
+  .vs-divider {
+    padding: 1rem;
+  }
+  
+  .vs-text {
+    font-size: 2rem;
+  }
+}
+
